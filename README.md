@@ -45,4 +45,4 @@ GitHub contributions are fetched through a public third-party API by the same-or
 - No analytics or contact-form service is enabled. Contact uses email links, a clipboard button, and a prefilled WhatsApp chat link.
 - The default metadata domain matches the existing portfolio. Set `NEXT_PUBLIC_SITE_URL` only if a future deployment uses a different URL.
 
-The portfolio is maintained in `HiberNuts/portfolio-1`. Pushes to `main` trigger its connected Vercel production deployment. See `THIRD_PARTY_NOTICES.md` for component attribution.
+The portfolio is maintained in `HiberNuts/portfolio-1`. It runs on Cloudflare Workers through OpenNext. Pushes to `main` deploy it with the GitHub Actions workflow in `.github/workflows/deploy.yml`; `npm run deploy` deploys from a local checkout. See `THIRD_PARTY_NOTICES.md` for component attribution.
