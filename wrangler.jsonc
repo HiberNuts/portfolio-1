@@ -1,0 +1,19 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "raghav-portfolio",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-11-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": {
+    "directory": ".open-next/assets",
+    "binding": "ASSETS"
+  },
+  "services": [
+    { "binding": "WORKER_SELF_REFERENCE", "service": "raghav-portfolio" }
+  ],
+  "routes": [
+    { "pattern": "raghav.works", "custom_domain": true },
+    { "pattern": "www.raghav.works", "custom_domain": true }
+  ],
+  "observability": { "enabled": true }
+}
